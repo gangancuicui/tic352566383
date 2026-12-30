@@ -1,0 +1,221 @@
+\documentclass[amsmath]{aastex702}
+\shorttitle{Alternating eclipses in TIC 352566383}
+\shortauthors{Liang}
+\journalinfo{Preprint v2 \quad 30 December 2026 \quad Not peer reviewed}
+\newcommand{\bt}{\mathrm{BTJD}}
+\newcommand{\figpage}[3]{\begin{figure}[ht!]\centering\includegraphics[width=.96\linewidth]{#1.pdf}\caption{#2}\label{#3}\end{figure}}
+\begin{document}
+\hypersetup{pdftitle={Alternating Inner and Outer Eclipses in TIC 352566383},pdfauthor={Sujun Liang},pdfsubject={Archival photometry and three-body dynamics, preprint v2}}
+\title{Alternating Inner and Outer Eclipses in TIC~352566383\\
+A Three-body Test with TESS, Gaia and Archival Photometry}
+\author[orcid=0009-0002-6782-3901,gname=Sujun,sname=Liang]{Sujun Liang}
+\affiliation{Independent Researcher}
+\email[show]{gangancuicuidog@gmail.com}
+\begin{abstract}
+We test whether the disappearing 6.97-day eclipses and the 80-day astrometric motion of TIC~352566383 belong to a single compact triple. A public candidate catalog reported both periods and proposed an inclined triple. We fit 11 primary and 11 secondary TESS windows, two outer eclipses, 89 Gaia along-scan positions and 56 radial velocities. The 97.32 ppt event listed for the opposite outer eclipse matches an inner primary in sector 67. The outer event in sector 102 has a depth of 24.73 ppt. The primary timing rms falls from 21.70 minutes for a linear ephemeris to 0.63 minutes in the joint fit. The model places a transit of the tertiary across the faint inner star 36 hours before the deep sector 101 event. The measured loss in this withheld window is 0.62\%. Its spatial pattern correlates with that of the deep event at 0.954 after removing a background plane. A sector 94 dip precedes the refitted prediction by 11.25 minutes. All its core samples carry quality flags. The model tracks depth changes in 82 external primary windows and places the tertiary in front of the primary at four ASAS-SN epochs. The earliest two alignments are sensitive to the fitted elements. A local solution yields a mutual inclination of $10.1^\circ$ and a pole circulation time of 9.06 yr. When each fitted outer eclipse is withheld in turn, the timing errors reach 67 and 159 minutes. The Gaia orbit reduces rms prediction error by 56.1 percent on withheld time intervals. The combined data favor a dynamically interacting, triply eclipsing system.
+\end{abstract}
+\keywords{Eclipsing binary stars --- Multiple stars --- Orbital dynamics --- Astrometry}
+\section{What was already known}
+TIC~352566383 is Gaia DR4 6356509335602834944 at $(\alpha,\delta)=(326.374424^\circ,-76.609490^\circ)$ at J2017.5. It has $G=12.61$ and $T=12.16$ and appears in the unvetted machine selection of \citet{kostov}, Table 2. The Gaia DR4 \citep{mission,dr4} astrometric orbit gives $P=80.41499\pm0.08079$ d, $e=0.232\pm0.073$, $i=92.43^\circ\pm2.00^\circ$, and a photocentre semimajor axis of $0.2254\pm0.0098$ mas.
+
+R4726 \citep{snow} connects a disappearing binary, timing variations and longer-period events in sectors 101 and 102. The report proposes a tilting triple. Its two outer-event times guided our window selection. We measured the fluxes and times independently. The batch is labeled 2026 December 25. Its file history records a commit on December 26 at 02:04 UTC. We ask whether an integrated orbit accounts for additional photometric signatures. Nodal regression in compact triples provides a physical mechanism \citep{bork,rapp}. A related analysis of TIC~396066970 motivated this test \citep{preprint}.
+
+\clearpage
+\section{Disappearing inner eclipses}
+\figpage{overview}{Top, central losses at primary conjunctions of the reference integration. Open symbols show survey losses within 1.05 hr of a primary centre. Band and phase affect their heights. Diamonds show median shared-shape depths by TESS sector, with late nondetections placed at zero. Bottom, local aperture photometry and integrated models. Each curve uses its own measured centre.}{overview}
+
+We retrieved all seven MIT Quick-Look Pipeline (QLP) light curves and corresponding TESSCut images. Sectors 13, 27 and 67 have cadences of 1800, 600 and 200 s. An ephemeris-free screen compares the median simple aperture photometry (SAP) within 0.04 d of each trial time with sidebands centred 0.27 d away. A 1.3\% threshold recovers four, three and four dips respectively. At later times instrumental edges and high backgrounds also pass this screen.
+
+The main fit requires zero QLP quality flags and finite positive SAP. Each 0.9 d segment has a local linear baseline. Initial estimates used a common radius ratio, sector-dependent speeds, locally varying chords and individual centres. We integrated exposures at 11 Gauss--Legendre nodes. The primary near $\bt=1664.13$ is partial. Its isolated free-shape depth is unreliable, so we fit the available samples jointly. Secondary windows are centred using a geometric template about 3.45 d after each primary. The shallowest individual centres have large errors.
+
+Here $\bt$ denotes $\mathrm{BJD}_{\mathrm{TDB}}-2457000$. The primary series reach about 9.5\%, 4\% and 10\%. Sectors 94, 101, 102 and 103 show no repeated signal of comparable depth. In 11 well-covered late primary windows outside the deep outer event, the largest local 46-minute box loss is 0.37\%. Independent pixel apertures at 13 accessible late positions along the linear ephemeris give median losses below 0.2\% in absolute value. These finite searches leave gaps in coverage.
+
+A changing aperture can alter eclipse depths, but it cannot readily explain a large change in duration. In an initial shared-shape fit, first-to-last contact lasts about 5.0 hr in sector 13, 3.3 hr in sector 27 and 5.1 hr in sector 67. The integrated solution moves the line of sight across the inner orbital plane. The projected separation can cross zero twice during one revolution of the orbital pole.
+
+\clearpage
+\section{Dynamical and photometric inference}
+A is the brighter inner star, B its companion, and C the tertiary. We integrate Newtonian Jacobi initial conditions with REBOUND \citep{rebound,ias,whfast}. The axes point east, north and toward the observer. Apparent positions use $\mathbf{r}+z\mathbf{v}/c$ to first order in light time. For foreground $j$ and background $i$, the loss is
+\begin{equation}
+ \Delta F=f_i\frac{\int_{\mathrm{overlap}} I_i(\mu)\,dA}{\int_{\mathrm{disc}} I_i(\mu)\,dA},\quad
+ I_i=1-u_i(1-\mu)-v_i(1-\mu)^2 .
+\end{equation}
+The spherical photospheres use quadratic coefficients $(0.37,0.19)$, $(0.48,0.16)$ and $(0.50,0.15)$ for A, B and C. We integrate over annuli and five time nodes per photometric bin. Positions within each short window use the velocity and acceleration at its reference centre.
+
+The initial search uses eclipse summaries and ten starting geometries including two retrograde seeds. A symplectic search precedes IAS15 refinement. We then replace the summaries with 668 flux bins in 24 windows, including the deep sector 101 and broad sector 102 events. The sector 94 event and the shallow sector 101 precursor are excluded from the flux fit. Both tests are retrospective. Sector scales have a width of 0.09 about unity. Quadrature floors are 1.5 ppt for primary and deep outer bins and 0.92 ppt otherwise. The 11 late nondetections penalize projected separations below $1+R_B/R_A$ in units of $R_A$, with a scale of 0.035.
+
+\begin{table}[ht!]
+\centering\caption{Local solution and conditional sensitivity\label{param}}
+\begin{tabular}{lrrr}\hline\hline
+Component & A & B & C\\\hline
+Mass ($M_\odot$) & 1.157 & 0.405 & 0.581\\
+Local 16th--84th percentiles & 1.088--1.241 & 0.386--0.433 & 0.551--0.622\\
+Radius ($R_\odot$) & 1.346 & 0.394 & 0.553\\
+Fraction of TESS light & 0.9700 & 0.0063 & 0.0237\\\hline
+\end{tabular}
+\tablecomments{We used broad primary mass and radius priors of $1.16\pm0.17$ and $1.315\pm0.105$ in solar units, motivated by the unresolved TIC entry and allowing for dilution. We imposed no isochrone.}
+\end{table}
+A second calculation evaluates the integrated state directly at all 3340 exposure nodes. Relative to the accelerated local expansion, the rms and maximum differences are 0.043 and 0.190 ppt, respectively. Both are smaller than the adopted flux floors.
+
+We drew 128 Gaussian perturbations from the flux-fit curvature, correcting nonlinear drift in four timing constraints by adjusting the inner epoch and period, outer period and argument of pericentre. These draws track one local branch. Separate experiments vary orientation, atmospheric profiles, optical light fractions and sector selection. The full initial state and covariance are included with the data.
+
+At the reference epoch the fitted inner eccentricity components are $(-0.003630,0.040308)$ in the code's conjunction basis. The ratio $M_C/(M_A+M_B)$ is 0.3720, and $M_B/M_A$ is 0.3499. We solve the five linear astrometric terms and the velocity zero point at every nonlinear trial. The joint objective uses separate flux, position, velocity, scale, nondetection and stellar-prior residual blocks. Its value is a weighted diagnostic, since residual correlation and the approximate light priors preclude a simple probability interpretation.
+
+\clearpage
+\section{Astrometric and spectroscopic tests}
+\figpage{clocks}{Upper left, timing residuals and model values at the same cycles (orange ticks). Upper right, projected Gaia orbit after linear nuisance fitting. Lower left, radial velocities with catalog uncertainties. Lower right, residuals of continuum-subtracted Ca\,II profiles in grouped cross-validation. Reversed flips the outer velocity in the line model.}{clocks}
+
+We convert Gaia TCB epochs to TDB and use the median of at least four accepted CCD samples per transit. A five-parameter position, proper-motion and parallax fit leaves 0.1056 mas rms. Adding sky-plane sinusoids in a 10--500 d scan selects 80.43 d. In the integrated model, the photocentre in AU enters the parallax column. We assume $G$ fractions 0.004 and 0.025 for B and C. With a 0.038 mas transit scale, the residual rms is 0.0411 mas. The fitted parallax is 1.809 mas. We use the catalog orbit for initialization and checking only.
+
+A weighted radial-velocity search over 1--160 d peaks at 6.969 d. With 2.8 km s$^{-1}$ added in quadrature, the modeled velocity of A leaves 5.48 km s$^{-1}$ rms. Scaling the inner and outer terms separately gives factors 0.993 and 0.934. Using only the inner term leaves 13.01 km s$^{-1}$.
+
+The three Ca\,II lines of each of the 56 epoch spectra were fitted in velocity space with narrow and broad Gaussian absorption and local linear continua. The two fitted velocity scales in the stack are 1.037 and 1.035. Fixing both at unity gives 0.103 rms in relative flux versus 0.111 for inner motion alone and 0.123 for reversed outer motion. Five folds refit the line profile at fixed orbit, grouping visits separated by less than a day. The spectra and catalog velocities share observations.
+
+\clearpage
+\section{Four outer events}
+We retain the branch comparisons, uncertainty draws, figures of the original fits and long integrations of \href{https://doi.org/10.5281/zenodo.25653741}{version 1}. The revised SAP times and predictions below use the target-specific clock described in Section~\ref{newclock}.
+\figpage{outer}{Grey points show normalized SAP and dark dots local medians. Curves show predictions before sector recalibration. Orange marks events excluded from the fit. Percentages use a quadratic baseline.}{outevents}
+\begin{table}[ht!]
+\centering\caption{Outer events with corrected SAP centres\label{outmeas}}
+\begin{tabular}{lrrrrr}\hline\hline
+Foreground / background & Sector & SAP centre & SAP & Pixels & Model\\
+& & (BTJD) & (\%) & (\%) & (\%)\\\hline
+C / A & 94 & 3868.254046 & 15.31 & 17.11 & 18.16\\
+C / B & 101 & 4108.936610 & 0.615 & 0.702 & 0.621\\
+C / A & 101 & 4110.439931 & 14.59 & 13.94 & 15.76\\
+A / C & 102 & 4140.630207 & 2.473 & 2.366 & 2.367\\\hline
+\end{tabular}
+\tablecomments{Losses in percent. SAP centres use the corrected exposure times with free shifts. The last two columns retain the original fixed-time pixel and model depths for comparison.}
+\end{table}
+
+R4726 lists 97.32 ppt in its summary and about 2.5\% in its narrative for the opposite outer eclipse. Sector 102 agrees with the latter. Detrending reduces the template depth to 1.58\% and shifts the centre by 34 min.
+
+Line 4817 of the \href{https://github.com/Snowstar38/eclipses-by-appointment/blob/9a30bbee2d948d7371c75f0b95bc4353a049f556/reviews/2026-12-25-edge-on-appointments/events/events.csv}{event table} places the 97.32 ppt dip in sector 67 at BTJD 3134.8268, 2.17 min before inner primary 212. The projected A--B separation is $0.235R_A$, with C more than $57R_A$ away. The predicted loss is 96.25 ppt. The separate placement table gives 22.32 ppt in sector 102.
+
+Table~\ref{outmeas} uses all finite SAP samples. Removing three flagged points among 203 in the sector 102 core gives 2.478\% at BTJD 4140.6305. Neither sector 101 fit changes. Free-shape fits give 14.67\% at BTJD 4110.4398 and 2.49\% at 4140.6255.
+
+\clearpage
+\section{Was the same star dimming?}
+\figpage{localization}{Top, difference images normalized to their own peaks. White crosses indicate the Gaia position used for extraction. Circles mark positive-flux centroids. Bottom left, the sector 101 precursor and control windows. Bottom right, the brighter neighbour in sector 94 responds weakly as the target fades.}{pix}
+The predicted C/A event in sector 94 falls entirely in a high-background interval. All 156 QLP samples within 0.18 d have nonzero quality flags. A search retaining flagged data recovers a dip at BTJD 3868.256. Other candidates include large instrumental excursions. Linear through cubic baselines give 14.78--15.31\% loss. After removing a common sky series estimated from faint pixels, the positive lost-light centroid within 1.85 pixels lies 0.081 pixel from the target. TIC~352566373, about $59''$ away, has a fitted loss of only 0.76\%. We retain this as a flagged archival test.
+
+The refitted geometry puts C across B near BTJD 4108.94152, 35.96 hours before C crosses A. All 90 QLP points within 0.104 d pass the quality cut. The fitted centre precedes the prediction by 7.07 minutes. After removing a constant and two spatial gradients, the two difference images correlate at 0.954. Projection on the deep template yields 0.585\% loss.
+
+At the refitted template time the SAP depth is 0.610\%. Only one of 1151 overlapping comparison windows exceeds this amplitude. Its spatial correlation is 0.164. The largest projection among 293 sector 101 controls is 0.190\%. These windows share exposures.
+
+\clearpage
+\section{Ground-based tests of the tertiary}
+\figpage{survey}{ASAS-SN visits during calculated passages of C across A. Direct and difference-plus-reference measurements use the same archive images. Symbols are offset by $0.10$ hr in opposite directions for clarity. Dashed lines show two alternative limb-darkening fits. The solid curve carries the TESS prediction into other passbands.}{as}
+
+We queried ASAS-SN Sky Patrol V3 \citep{shap,koch} for object 153094824. Direct measurements require quality zero, a detection and magnitude error below 0.05. We retained 6853 exposures in 2518 visits. The subtraction product yields 8398 exposures in 2961 visits with good-image and zero native quality flags, positive flux and relative errors below 5\%. The baseline uses up to 100 measurements nearest in time from the same field, camera and band outside a half-day guard. Visit grouping uses a gap of 0.03 d. We inspected outliers during exploration, excluding the entire archive from the orbital fit.
+
+The nominal orbit places five direct visits inside four C/A events. Rms errors are 2.89 percentage points (pp) for the orbit and 11.17 pp for zero loss. In 2016 and 2018 one direct exposure per event passes the quality cut. Two and three difference measurements survive. Only 50 and 75 of 128 local draws, respectively, produce any loss at these early epochs. The later visits in 2025 December and 2026 August are more stable, with 128 of 128 draws overlapping at the first samples.
+
+The second field in 2025 December gives 1.83\% loss where the model predicts 6.33\%. Five direct visits during predicted occultations of C also have smaller rms about zero than about the unmodified model. A cool tertiary may contribute less in the optical bands. These sparse samples leave the color correction uncertain.
+
+\clearpage
+\section{Do primary eclipses require a changing chord?}
+\figpage{tests}{Upper panels, external flux and calendar-year holdouts. Each primary conjunction has unit total weight. The integrated orbit uses no external depth calibration. Lower left, full-sample signed-impact harmonic scan. Lower right, the change in summed squared flux residuals for translated outer-event templates. Orange highlights the unshifted clock.}{test}
+
+We compare visits within 3.6 hr of each modeled conjunction. We exclude projected A--C separations below $2R_A$ and B--C separations below $1.1R_A$. Direct ASAS-SN, Gaia $G$ and WISE W1 contribute 134 visits at 82 primary conjunctions over 14 calendar years. All 21 frames from the separate WISE post-cryogenic catalog also appear in AllWISE. We use the AllWISE reduction once per frame. We retain W2, BP, RP and subtraction products as checks. With the same clock, speeds and radii, we fit a constant separation or signed harmonic $b(t)=b_0+c\cos(2\pi t/P)+s\sin(2\pi t/P)$, using $|b|$ for the loss. We use eight starting configurations and refit the empirical terms after removing each calendar year.
+
+The integrated prediction gives 1.21 pp rms versus 3.43 pp for constant separation. Harmonics at the dynamical period, half and twice that period give 1.23, 2.59 and 3.62 pp. The in-sample minimum near 9.2 yr competes with structure near 8.3 yr. A secondary sample of 114 visits at 89 events gives 1.18 pp for the reference and 1.16 pp for zero loss. Primaries carry the external evidence for changing depth.
+
+For a separate test, we removed predicted inner eclipses and shifted the C/A template over 0.4--40 d in both directions. The unshifted reduction in squared flux error is 0.0588 versus at most 0.0011 among 1982 shifts. The shifts sample different numbers of visits and share observations.
+
+\clearpage
+\section{Infrared and photographic constraints}
+\figpage{archives}{The upper panels show strict SPHEREx photometry and modeled separation in units of the contact distance at all image times. The dashed line indicates contact. Lower left, ATLAS-calibrated DASCH residuals with nominal dimmings above 0.035 mag circled. Lower right, sampled eccentricity envelopes per millennium for the reference solution.}{arc}
+
+We retrieved 615 SPHEREx DR1 and QR3 cutouts at the target. We subtract the background image and a local sky, mask bad pixels and convert the fractional 2.5-pixel aperture to mJy using the projected pixel area. We recover wavelengths from detector coordinates. A robust cubic fit in log wavelength and log flux within each detector excludes the visit under test and phases within 0.2 d of primary conjunction. The strict mask leaves 501 measurements, with 569 under a relaxed mask.
+
+No exposure intercepts a modeled eclipse. The closest A--C separation is $1.791R_A$, exceeding the $1.411R_A$ contact threshold. As a control we impose a persistent primary chord at $b=0.30$, a 0.92 primary flux fraction and infrared limb coefficients $(0.15,0.10)$. It predicts at least 1.5\% loss in 24 strict images from nine conjunctions. Their rms about zero is 4.03 pp, compared with 9.67 pp about that control. A smaller aperture gives 3.67 and 9.38 pp. A fixed Gaussian image template gives 5.04 and 11.17 pp. These correlated measurements test continued deep eclipses only.
+
+DASCH \citep{grindlay} provides two calibrations of overlapping historic plates. We retain 1404 ATLAS and 1414 APASS measurements over 1889--1989. The ATLAS rms changes from 0.17980 to 0.17967 mag after subtracting the nominal prediction. Some alternative branches worsen the residuals. The century extrapolation carries substantial phase uncertainty. The plates have little leverage on the pole period.
+
+
+\clearpage
+\section{Physical interpretation and limits}
+\begin{table}[ht!]
+\centering\caption{Different clocks in the reference calculation\label{clocktable}}
+\begin{tabular}{lr}\hline\hline
+Quantity & Estimate\\\hline
+Primary linear ephemeris (BTJD) & $1657.16544 + 6.9701768\,N$\\
+Mean orbital periods during TESS (d) & 6.97021, 80.4083\\
+Osculating periods at BTJD 1657.16 (d) & 6.96804, 80.9569\\
+Osculating eccentricities & 0.0405, 0.2617\\
+Inclinations to the sky plane & $90.55^\circ$, $92.51^\circ$\\
+Inner minus outer node & $-9.88^\circ$\\
+Mutual inclination & $10.07^\circ$\\
+Inner pole circulation & 9.06 yr\\\hline
+\end{tabular}
+\tablecomments{Mean periods use fits to unwrapped relative longitude in each initial orbital plane over BTJD 1657--4178. Pole circulation uses a 36 yr backward integration of the inner angular-momentum vector about the total. Instantaneous elements evolve.}
+\end{table}
+The 11 primary timing residuals span 55.99 min. Their rms is 21.70 min for a linear ephemeris and 21.95 min after applying only the fitted barycentric light delay and refitting a line. The integrated solution gives 0.63 min. Secondary times are much weaker, with 14.78 min rms. Removing the sector 67 photometry shifts its primary times by up to 19.6 min. Local refits withholding sectors 101 and 102 miss their respective outer centres by about $-67$ and $+159$ min in a tangent-velocity approximation. These fits start near the reference and keep the late nondetection information from other sectors.
+
+Local draws give $9.91^\circ$--$10.24^\circ$ for the mutual inclination and 8.96--9.14 yr for circulation (16th--84th percentiles). Reflecting the sky orientation leaves a competitive solution. Changing the assumed $G$ light fraction of C from 0.010 to 0.045 shifts its mass from 0.559 to 0.610 $M_\odot$. The sensitivity to surface brightness, dilution and model selection exceeds the precision of individual fitted digits. Two shorter-circulation solutions near 8.0 yr give weighted scores of 1041 compared with 663 for the reference. The empirical scan in Figure~\ref{test} is less discriminating.
+
+For comparison, the reference geometry proposed for TIC~396066970 has a nearly equal inner pair \citep{preprint}. Here the fitted inner mass ratio is 0.35. A single common depth for alternating primary and secondary eclipses would therefore suppress the physical difference most visible in the sector 101 double passage.
+
+A distinct source, TIC~352566385, lies $23.98''$ away. Its Gaia DR4 parallax differs by $0.022\pm0.073$ mas and its proper motion by 0.049 mas yr$^{-1}$ in quadrature. The projected separation using the catalog parallax is about 13240 au. This is a candidate wide co-moving neighbour. The radial velocity and line-of-sight separation needed for a binding test are unavailable. It contributes only 0.58\% of the primary system's $G$ flux, but faint contaminants warrant care when interpreting the shallow signal.
+
+\clearpage
+\section{Exposure times and the orbital solution}\label{newclock}
+We matched QLP cadences to the full-frame exposure sequence using the first frame index and elapsed cadence counts. For each exposure we recovered $t={\tt TIME}-{\tt TIMECORR}$ from the cutout and added $\boldsymbol{r}_{\rm TESS}(t)\cdot\hat{\boldsymbol{n}}/c$ in days. Here $\hat{\boldsymbol{n}}$ points to the target. We interpolated the barycentric spacecraft position from three-hour \href{https://ssd.jpl.nasa.gov/horizons/}{JPL Horizons} vectors in the ICRF using a cubic spline in TDB.
+We matched all 59,659 QLP frames in seven sectors, of which 49,026 carry zero quality flags. The sector 102 cutout includes 62 additional frames before the event. A row-by-row match would shift the remainder of that sector by 62 exposures. In sector 101 the median timing correction is $+117.50$ s. The individual events require different corrections.
+\begin{figure}[htbp]\centering
+\includegraphics[width=.88\linewidth,height=.46\textheight,keepaspectratio]{clock_events.pdf}
+\caption{Time corrections and outer-event predictions. The exposure sequence identifies the gap in the sector 102 QLP series. Event offsets compare the original time column, the spacecraft correction and the local refit.}\label{corr352}
+\end{figure}
+
+\begin{table}[htbp]\centering
+\caption{Effect of timing corrections on the four outer events}
+\begin{tabular}{llrrrr}\hline
+Sector & Event & Shift (s) & Original & Time only & Refit\\\hline
+94 & C/A & $-1.96$ & $-9.33$ & $-9.36$ & $-11.25$\\
+101 & C/B & $+104.88$ & $-6.17$ & $-4.42$ & $-7.07$\\
+101 & C/A & $+110.58$ & $+0.03$ & $+1.87$ & $+0.03$\\
+102 & A/C & $-1.51$ & $-0.82$ & $-0.84$ & $-0.83$\\\hline
+\end{tabular}
+\tablecomments{Shift is corrected minus original SAP centre. The last three columns are measured minus predicted time in minutes. Only the last column uses the refitted orbit.}
+\end{table}
+
+The deep sector 101 event provides a check on the two time columns. The absolute difference between the QLP and cutout centres falls from 151.84 to 2.25 s. The two products use the same exposures. The shallow event has a much larger block-residual timing scale of 383 s, compared with 14 s for the deep event.
+
+\clearpage
+\subsection{Stability of the local solution}
+We fitted the same 668 photometric bins, 89 Gaia transits and 56 radial velocities, keeping the original exposure widths and weights. We optimized 20 parameters and eliminated five flux scales analytically. With the orbit held fixed, the clock change increases the sector 101 deep-event rms from 1.062 to 1.881 parts per thousand. Refitting restores 1.062. The objective changes from 663.129 to 663.149. The mean outer period increases by 8.41 s to 80.408373 days, the mutual inclination changes from $10.065364^\circ$ to $10.065723^\circ$, and the pole circulation time changes from 9.055871 to 9.055326 years. The same 11 late windows satisfy the nondetection criterion.
+
+Withholding each fitted outer eclipse and keeping the remaining nondetections, the predicted minus observed offsets change from $-65.74$ to $-67.35$ min in sector 101 and from $+157.43$ to $+159.41$ min in sector 102. These comparisons use free-shape centres and the tangent-velocity approximation. The absolute prediction errors are much larger than the clock shifts. The refit retains 134 measurements in 82 external primary windows with equal-window rms 12.133 parts per thousand. The five ASAS-SN points at four outer events give 2.89 percentage points rms, compared with 2.67 for the original orbit.
+
+\subsection{The disappearing inner eclipse at fixed aperture}
+Between sectors 67 and 103 the default QLP aperture changed to a three-by-three square. We placed fixed circular apertures at the target position on the four-by-four cutouts. With a local background, the missing flux in a 0.9-pixel aperture changed from $83.96\pm1.74$ to $-0.91\pm0.47$ electrons per second (four and three windows). With the original background the corresponding measurements are $88.31\pm0.71$ and $-0.15\pm0.33$. Radii of 0.7 and 1.0 pixels give the same disappearance.
+\subsection{Predicting withheld Gaia transits}
+We tested whether a period chosen on part of the Gaia time series predicts the remaining along-scan positions. We divided the observing baseline into three equal time intervals. In a second test we grouped visits separated by gaps longer than five days and assigned successive groups cyclically to three folds. Each fit used only the training transits to estimate the five astrometric parameters, reject residuals beyond eight scaled median absolute deviations and search 6001 frequencies uniformly spaced between $1/700$ and $1/10$ day$^{-1}$. We refined the best frequency locally and fitted four coefficients for the projected circular motion. For each split we summed squared prediction errors over the three test folds before taking the square root of the ratio to the five-parameter error.
+\begin{figure}[htbp]\centering
+\includegraphics[width=.94\linewidth]{validation.pdf}
+\caption{Gaia astrometry. Left, residual variance fitted by a projected circular orbit as a function of period. Right, prediction error relative to the five-parameter fit. Each bar uses a new period search. The two partitions use the same transits.}\label{gain}
+\end{figure}
+All six fits reduced the prediction error (Figure~\ref{gain}). The full search peaked at 80.430 days. The training periods spanned 80.434--80.525 days for the contiguous intervals and 80.379--80.470 days for the interleaved visits. The respective reductions in pooled rms were 56.1\% and 59.1\%. For a check on period selection we randomly flipped the signs of five-parameter residuals by visit group and repeated the scan over 3300 frequencies. For both 0.75-day and 5-day group boundaries, none of 4999 randomizations reached the observed peak. The single-target tail probability reaches the simulation floor of 0.0002 for each grouping.
+\clearpage
+\section{Dynamical checks and conclusions}
+We integrated the reference state with WHFast for 100000 yr using a 0.16 d step. At ten-year samples the inner eccentricity stayed below 0.053 and the outer below 0.276. The maximum sampled fractional energy deviation was $1.73\times10^{-5}$ or smaller. A 5000 yr run at 0.08 d showed comparable eccentricity bounds. MEGNO approached 2 at 2000 yr for both steps \citep{megno}. The experiment covers a single point-mass solution. Tidal evolution, stellar evolution and the possible distant companion are outside this calculation.
+
+A separate DOP853 integration compares Newtonian and first post-Newtonian Einstein--Infeld--Hoffmann accelerations at the ten primary epochs after the initial state. Relativity shifts the final time by 2.84 min at fixed initial conditions. Removing a linear timing trend leaves 0.010 min rms. The Newtonian comparator agrees with REBOUND within $3\times10^{-5}$ min in the lower precision run.
+
+The strongest evidence for the geometry is the combination of the two velocity scales, the changing primary chord and the sector 101 sequence. The light lost 36 hours before the deep transit has the spatial pattern and amplitude expected as C covers B. The flagged earlier sector 94 event and the additional ground-based epochs support the same geometry with different systematic limits. The roughly nine-year circulation is a conditional dynamical interpretation. A unique three-dimensional orientation and a bound fourth component remain open.
+
+\section{Data, provenance and reuse}
+The companion archives include the original tables and orbital solutions, revised event centres, exposure matches, prediction tests and numerical software. Original images, spectra and catalog files are available from the source archives. Gaia source 6356509335602834944 and ASAS-SN object 153094824 identify the principal external products. The ASAS-SN direct and subtraction releases are \texttt{85548276addd484b} and \texttt{545c5a6c6a4598b7}, with service IDs \texttt{59a069d24cd114b7} and \texttt{323dcb2d955c0a18}, respectively. SPHEREx images use \doi{10.26131/IRSA678} and \doi{10.26131/IRSA662}. The Harvard plates use DASCH DR7 reference IDs 9006206368 and 421452982763634. The R4726 report and data are cited at fixed Git commits.
+
+\begin{acknowledgments}
+We used data from ESA's \href{https://www.cosmos.esa.int/gaia}{Gaia mission}, processed by the Gaia Data Processing and Analysis Consortium. National institutions participating in the Gaia Multilateral Agreement funded DPAC. NASA's Science Mission Directorate funds TESS. We used MIT QLP products and TESSCut at MAST, operated by STScI. ASAS-SN Sky Patrol V3 (Shappee et al., in preparation) acknowledges the Gordon and Betty Moore Foundation (GBMF5490 and GBMF10501), the Alfred P. Sloan Foundation (G-2021-14192 and G-2026-79678), NSF (AST-2407205) and the University of Hawai'i.
+We used the NASA/IPAC Infrared Science Archive, WISE, NEOWISE, SPHEREx, Harvard DASCH and CDS VizieR. NASA funds the SPHEREx products made by JPL and Caltech.
+
+\textit{AI assistance.} GPT-6.3 Astra assisted with the analysis, numerical checks, figures, manuscript and revision.
+\end{acknowledgments}
+\facilities{TESS, Gaia, ASAS-SN, WISE, SPHEREx, MAST, IRSA}
+\software{REBOUND 5.2.5, Astropy 8.0.3 \citep{astropy}, NumPy 2.4.6, SciPy 1.18.0, Matplotlib 3.11.1}
+
+\clearpage
+\input{references}
+\end{document}

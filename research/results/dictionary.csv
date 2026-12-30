@@ -1,0 +1,56 @@
+file,rows,purpose,columns
+al_search.csv,6,Independent frequency and timing checks,period | rms_mas
+astrometry.csv,89,Flux and astrometric orbit fits,transit_id | btjd | nccd | angle | plx_factor | al | five | orbital | residual | pm_year
+blind.csv,21,Independent frequency and timing checks,sector | rank | btjd | contrast | n | flagged
+branches.csv,14,Flux and astrometric orbit fits,label | step | score | mut | rms_t | rms_s | al | rv | tau | pin | k | h | ratio | pout | ecc | incl | node | omega | tp | iin | delta | mAB | q | RA | prior_dt_h | prior_b | prior_d
+catalog_events.csv,5,Prior-work checks and event provenance,line | sector | kind | used | btjd | source_ppt | identification | model_ppt | AB | AC | BC | matching_cycle | time_diff_min
+coverage.csv,25,Inner and outer eclipse windows,sector | k | btjd | n | box_fraction | worst | overlap
+draws.csv,128,"Uncertainty, calibration and deleted sectors",draw | MA | MB | MC | RA | RB | RC | mutual | ein | fB | fC | period | adjust_min | epoch0 | epoch1 | epoch2 | epoch3 | epoch4 | epoch5 | epoch6 | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | x10 | x11 | x12 | x13 | x14 | x15 | x16 | x17 | x18 | x19
+elements.csv,20,Flux and astrometric orbit fits,name | value | local_sd
+ephemeris.csv,2,Independent frequency and timing checks,tag | period | t0 | span_min | rms_min | ltte_rms | model_rms
+external_scores.csv,22,External archive tests,source | group | n | dates | observed | expected | rms | constant | mad
+gr.csv,20,Model history and dynamics,tol | tc | t_rebound | t_dop | t_eih | dt_min | detrended_min
+inner.csv,11,Inner and outer eclipse windows,k | sector | tc | err_min | b | speed | depth | dur_h | scale | radius_ratio | rms
+inner_history.csv,1792,Model history and dynamics,k | secondary | btjd | b | speed | depth
+intervals.csv,19,"Uncertainty, calibration and deleted sectors",quantity | p16 | p50 | p84 | mean | sd | above0 | n
+line_profiles.csv,2742,Spectral profiles and grouped validation,btjd | grid | depth | model | residual
+lines.csv,9,Spectral profiles and grouped validation,line | model | in_rms | cv_rms | gamma | inner | outer | sigma1 | depth1 | sigma2 | depth2
+megno.csv,8,Model history and dynamics,step | yr | megno
+models.csv,11,Flux and astrometric orbit fits,label | cost | MA | MB | MC | RA | RB | RC | mutual | ein | fB | fC | mean_pin | mean_pout | pole | rv_rms | al_rms | pri_rms | sec_rms | primary | secondary | S101 | S102
+no_eclipse_pixels.csv,13,Difference imaging and controls,sector | k | linear | n | fluxloss | scatter
+omitted.csv,13,"Uncertainty, calibration and deleted sectors",omitted | success | tc | offset_min | impact | loss_at_tc | depth | mutual
+outer_check.csv,65,External archive tests,source | band | camera | images | btjd | n | controls | loss | se | year | pred | kind | dAB | dAC | dBC | k | sec | dt_h | b | speed
+outer_curves.csv,1230,Inner and outer eclipse windows,event | btjd | dt_h | quality | SAP | neighbor | norm | predicted
+outer_history.csv,77,Model history and dynamics,btjd | utc | kind | d | limit | depth | start | end | h
+outer_methods.csv,60,Inner and outer eclipse windows,event | sector | product | degree | pred_btjd | mid | offset_min | depth | expected | mad | count | zero
+outer_quality.csv,8,Inner and outer eclipse windows,event | selection | n_fit | n_core | btjd | depth | scatter
+outliers.csv,131,External archive tests,source | band | camera | images | btjd | n | controls | loss | se | year | pred | kind | dAB | dAC | dBC | k | sec | dt_h | b | speed
+period_scan.csv,171,External archive tests,period | rms
+photofit.csv,668,Flux and astrometric orbit fits,sequence | sector | btjd | seconds | loss | error | model | offset_days | width_days
+pixel_flux.csv,1754,Difference imaging and controls,event | dt_h | flux | sky | model
+pixel_maps.csv,278,Difference imaging and controls,event | x | y | signal | bgsub | dist
+pixels.csv,7,Difference imaging and controls,event | sector | product | mid | n | core_n | x | y | cx | cy | offset | peak_x | peak_y | peak_dist | depth | expected | sky_span | corr | amp_ratio
+plate_comparison.csv,2818,Photographic archive,ref | series | plate | solution | t | exptime | dm | keep | n_controls | ctrl | main | hot | cool | mirror | lowG | highG | range_mag | n_models
+plate_results.csv,12,Photographic archive,dataset | tag | n | start | end | scatter | flat | rms | deeper | mean_expected | mean_observed | gain
+pole.csv,822,Model history and dynamics,btjd | angle_rad | hx | hy | hz
+profiles.csv,1807,Inner and outer eclipse windows,k | dt_h | y | model
+rv_peaks.csv,20,Independent frequency and timing checks,rank | period | power
+same_type.csv,42,External archive tests,data | secondary | model | visits | events | years | rms
+search.csv,10,Flux and astrometric orbit fits,label | step | score | mut | rms_t | rms_s | al | rv | tau | pin | k | h | ratio | pout | ecc | incl | node | omega | tp | iin | delta | mAB | q | RA
+secondary.csv,11,Inner and outer eclipse windows,k | sector | tc | err_min | light | light_err | n | snr
+shape_tests.csv,7,Inner and outer eclipse windows,tag | u | v | lightA | method | degree | cost | k | c13 | c27 | c67 | v13 | v27 | v67 | b13 | b27 | b67 | d13 | d27 | d67 | t0 | t1 | t2 | t3 | t55 | t56 | t57 | t211 | t212 | t213 | t214
+spatial_controls.csv,294,Difference imaging and controls,role | btjd | n | sap | scale | correlation | depth | gradient
+spx_checks.csv,30,SPHEREx photometry and control fits,band | method | n | controls | mad | rms | n_central | nevents | rms_zero | rms_constant
+spx_photometry.csv,615,SPHEREx photometry and control fits,key | release | band | mjd | um | x | y | flags | sky_n | edge | halo | bad25 | loose | strict | mJy20 | mJy25 | psf | dAB | dAC | dBC | btjd | k | dt_h | constant | aperture | small | quadratic | template | loose_ap
+tess_events.csv,13,Inner and outer eclipse windows,sector | tc | err_min | depth | sd | duration_hr | fwhm_hr | power | mad | n | exptime | cycle | type | method
+tess_methods.csv,52,Inner and outer eclipse windows,sector | tc | err_min | depth | sd | duration_hr | fwhm_hr | power | mad | n | exptime | cycle | type | method
+time_controls.csv,1151,Difference imaging and controls,sector | mid | depth | scatter
+time_shifts.csv,1983,External archive tests,dt | gain | visits | events | deep_matches
+timing.csv,22,Independent frequency and timing checks,tag | sector | k | btjd | err_min | pred | oc_min | ltte | residual_min | b | v
+velocity.csv,56,Flux and astrometric orbit fits,transit_id | btjd | rv | sigma | predicted | inner | outer | rvB | rvC
+velocity_comparison.csv,4,Flux and astrometric orbit fits,model | rms | chi2 | offset | kin | kout
+visits.csv,6408,External archive tests,source | band | camera | images | btjd | n | controls | loss | se | year | pred | kind | dAB | dAC | dBC | k | sec | dt_h | b | speed
+whfast_0.08.csv,501,Model history and dynamics,year | dE_over_E | dL_over_L | a1 | a2 | e1 | e2 | imut_deg
+whfast_0.16.csv,10001,Model history and dynamics,year | dE_over_E | dL_over_L | a1 | a2 | e1 | e2 | imut_deg
+wide.csv,2,Target field and co-motion,release | source_id | delta_parallax | sigma_parallax | delta_pmra | sigma_pmra | delta_pmdec | sigma_pmdec | angle_DR4 | AU | dv | vesc_proj | G_ratio
+year_holdout.csv,248,External archive tests,source | year | k | secondary | btjd | dt_h | loss | weight | frozen | constant | zero | sameP | halfP | doubleP

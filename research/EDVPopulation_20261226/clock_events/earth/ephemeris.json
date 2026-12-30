@@ -1,0 +1,15 @@
+{
+  "basis": "earth",
+  "sha256": "1effebe69435da8b6e7ac182ba23eaf52b9df897b050f6ab126ed209cafd2c66",
+  "response_sha256": "32a11324fa4bc97ded64bce1d46f3375890f924b606a7aaf8a82cf104c5fdb42",
+  "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27-95%27&CENTER=%27500%400%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%271%27&REF_PLANE=%27FRAME%27&REF_SYSTEM=%27ICRF%27&OUT_UNITS=%27KM-S%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_TYPE=%27TDB%27&START_TIME=%27JD2458320.0%27&STOP_TIME=%27JD2461350.0%27&STEP_SIZE=%273+h%27",
+  "rows": 24241,
+  "start_jd": 2458320.0,
+  "stop_jd": 2461350.0,
+  "coarse_n": 12120,
+  "coarse_median_s": 5.17057881597697e-07,
+  "coarse_p99_s": 0.0002628870405940235,
+  "coarse_max_s": 0.0021597486039991154,
+  "ra_deg": 326.37442412627,
+  "dec_deg": -76.60948994548
+}

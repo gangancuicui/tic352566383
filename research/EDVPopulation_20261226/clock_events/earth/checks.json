@@ -1,0 +1,23 @@
+{
+  "basis": "earth",
+  "inputs": 42,
+  "matched": 59659,
+  "quality_zero": 49026,
+  "ffi_only": 62,
+  "models_verified": 5,
+  "bins": 668,
+  "exposures": 1613,
+  "original_score": 663.1294571943646,
+  "max_original_prediction_error": 0.0,
+  "max_bin_shift_error_s": 6.939355463586594e-06,
+  "max_within_bin_spread_s": 0.03213185819541353,
+  "max_original_anchor_rounding_s": 0.3709827462444082,
+  "software": {
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "astropy": "8.0.3",
+    "rebound": "5.2.5",
+    "matplotlib": "3.11.1"
+  }
+}
